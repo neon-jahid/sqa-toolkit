@@ -1,0 +1,31 @@
+{
+    "name": "sqa-toolkit",
+    "version": "2.1.0",
+    "description": "Command-line SQA toolkit for websites and REST APIs",
+    "main": "index.js",
+    "bin": {
+        "sqa-toolkit": "index.js"
+    },
+    "scripts": {
+        "start": "node index.js --help",
+        "audit": "node index.js audit",
+        "test": "node --test"
+    },
+    "keywords": [
+        "sqa",
+        "qa",
+        "broken-link",
+        "accessibility",
+        "seo",
+        "security",
+        "api-testing",
+        "crawler",
+        "website-testing"
+    ],
+    "author": "Your Name",
+    "license": "MIT",
+    "dependencies": {
+        "axios": "^1.8.4",
+        "cheerio": "^1.0.0"
+    }
+}
